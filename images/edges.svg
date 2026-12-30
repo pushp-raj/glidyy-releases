@@ -1,21 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="Touchpad diagram. Left edge: brightness. Top edge: video seek. Right edge: scroll. Bottom edge: volume." font-family="Segoe UI, Helvetica, Arial, sans-serif">
-  <rect x="2" y="2" width="636" height="376" rx="26" fill="#171b26" stroke="#32394d" stroke-width="2"/>
-  <rect x="40" y="36" width="560" height="308" rx="22" fill="#0e1118" stroke="#3a4259" stroke-width="2"/>
-  <rect x="54" y="92" width="22" height="196" rx="11" fill="#ff9f0a"/>
-  <rect x="564" y="92" width="22" height="196" rx="11" fill="#38bdf8"/>
-  <rect x="180" y="50" width="280" height="22" rx="11" fill="#a78bfa"/>
-  <rect x="180" y="308" width="280" height="22" rx="11" fill="#30d158"/>
-  <g fill="none" stroke="#0e1118" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M65 118v-12m-5 5 5-5 5 5M65 262v12m-5-5 5 5 5-5"/>
-    <path d="M575 118v-12m-5 5 5-5 5 5M575 262v12m-5-5 5 5 5-5"/>
-    <path d="M206 61h-12m5-5-5 5 5 5M434 61h12m-5-5 5 5-5 5"/>
-    <path d="M206 319h-12m5-5-5 5 5 5M434 319h12m-5-5 5 5-5 5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" role="img" aria-label="Touchpad diagram. Left edge: brightness. Right edge: scroll. Bottom edge: volume. Top edge: a play or pause button, a video seek slider and a mute button." font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="1" y="1" width="558" height="378" rx="14" fill="#101214" stroke="#3b3e41"/>
+  <rect x="30" y="30" width="500" height="320" rx="12" fill="#17191c" stroke="#6c7072"/>
+  <rect x="40" y="91" width="77" height="198" rx="4" fill="#ff9f0a" fill-opacity=".34" stroke="#ff9f0a" stroke-opacity=".75"/>
+  <rect x="443" y="91" width="77" height="198" rx="4" fill="#38bdf8" fill-opacity=".34" stroke="#38bdf8" stroke-opacity=".75"/>
+  <rect x="123" y="40" width="74" height="45" rx="4" fill="#ff7a90" fill-opacity=".34" stroke="#ff7a90" stroke-opacity=".75"/>
+  <rect x="203" y="40" width="154" height="45" rx="4" fill="#a78bfa" fill-opacity=".34" stroke="#a78bfa" stroke-opacity=".75"/>
+  <rect x="363" y="40" width="74" height="45" rx="4" fill="#ff7a90" fill-opacity=".34" stroke="#ff7a90" stroke-opacity=".75"/>
+  <rect x="123" y="295" width="314" height="45" rx="4" fill="#30d158" fill-opacity=".34" stroke="#30d158" stroke-opacity=".75"/>
+  <g fill="#eff1f0" font-size="14" font-weight="600" text-anchor="middle">
+    <text transform="translate(83 190) rotate(-90)">Brightness</text>
+    <text transform="translate(477 190) rotate(90)">Scroll</text>
+    <text x="280" y="67">Video seek</text>
+    <text x="280" y="322">Volume</text>
+    <text x="400" y="67">Mute</text>
   </g>
-  <g font-size="18" font-weight="600">
-    <text x="92" y="196" fill="#ff9f0a">Brightness</text>
-    <text x="548" y="196" fill="#38bdf8" text-anchor="end">Scroll</text>
-    <text x="320" y="102" fill="#a78bfa" text-anchor="middle">Video seek</text>
-    <text x="320" y="290" fill="#30d158" text-anchor="middle">Volume</text>
-  </g>
-  <text x="320" y="196" fill="#9aa3b8" font-size="15" text-anchor="middle">Touch an edge and slide</text>
+  <path d="M150 54v17l12-8.500zM166 54h3v17h-3zM172 54h3v17h-3z" fill="#eff1f0"/>
+  <text x="280" y="186" fill="#a3a8a8" font-size="14" text-anchor="middle">Slide along an edge</text>
+  <text x="280" y="207" fill="#a3a8a8" font-size="14" text-anchor="middle">Tap a top button</text>
 </svg>
